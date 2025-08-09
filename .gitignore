@@ -1,0 +1,11 @@
+# Air temp directory
+/tmp/
+
+# Build artifacts
+/bin/
+/dist/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
